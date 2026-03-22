@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/ashu/Work/RnD/claude-code-team -type d -not -path */.*)",
+      "Skill(claude-api)",
+      "Bash(grep:*)"
+    ]
+  }
+}
